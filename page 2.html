@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+</head>
+	<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+body {
+		background-color: #383838;
+	}
+		div {
+			background-color: #F2ECE3;
+		}
+		article {
+    background-color: #F2ECE3;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+		}
+		aside {
+    background-color: #F2ECE3;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+		}
+header {
+    display: flex;
+    justify-content: flex-end;
+    height: 100px;
+    margin-bottom: 10px;
+    margin-bottom: 10px;
+    background-color: #000000;	
+    }     
+    
+nav {
+        margin-bottom: 10px; 
+		font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif"
+    }
+    
+main {
+        background-color: #FCFCFC;
+        margin-bottom: 10px; 
+    } 
+    
+		.fella{
+    width: auto;
+    height: 375px;
+    padding-left: 40px;
+    padding-top: 10px;
+		}
+		
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: x-small;	
+    padding-top: 10px
+		}    
+.h2 {
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;			
+		}
+	
+
+
+.topnav {
+    overflow: hidden;
+    background-color: #000000;
+} 
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: #CC6A87;
+    color: black;
+}
+
+.topnav a.active {
+  color: white;
+}
+
+.topnav .icon {
+  display: none;
+}
+.centeredimage {
+	 margin: auto;
+}
+
+@media screen and (max-width: 784px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+    
+
+@media screen and (min-width:784px){
+			article { 
+			float: left;
+			width: 50%;
+			}
+			aside {
+			float: right;
+			width: 40%;
+			}
+			footer {
+			clear:both;
+}
+    </style>
+</head>
+<body>
+
+<div id="wrapper">
+<header> <img src="links/logo.png"/> </header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="page 2.html">About</a>
+  <a href="page 3.html">Additional Reading</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+</nav>
+<div>
+  <article>
+	<h2 class="h2">About Ed Fella</h2>
+	<p>Edward “Ed” Fella is an american artist and graphic designer. He was born in 1938 in Detroit, MI. As a teenager, he attended Cass Technical HIgh School. After graduation in 1957, Fella hoped to obtain a painting scholarship to study in New York City or Los Angeles, but the offer he received was set in Indianapolis. He chose instead to forego college, remain in Detroit and enter the advertising field. From 1957 to 1987, Fella worked as a commercial artist, but felt this work was not enough for him. In 1985, Fella decided to go back to school, enrolling in Cranbrook Academy of Art. After Fella’s graduation in 1987, he was hired to work at the California Institute of the Arts, or CALARTS. Fella gave his last lecture at CALARTS in 2013, but still continues to create art to this day. </p>
+
+<p>Fella’s art and design style is very unique, and has often been considered to break every rule of typography and design. When Fella worked in the advertising industry, he was given the nickname “the King of Zing,” which was a result of his peculiar style. His works mostly consist of hand-drawn traditional typefaces, which have been distorted, creating each character to look different than the last. Fella also uses many different bright, flashy, and contrasting colors in his art. Throughout his career, Fella has worked with countless designers and students and much of Fella’s works have gone on to inspire tons of creative projects. As both a designer and educator, he has influenced a generation of students, encouraging them to think more broadly and to initiate independent bodies of work. </p>
+
+<p>Fella has had his pieces shown in many different galleries and temporary showcases. His work is held in the collection of the Cooper-Hewitt, National Design Museum, the Brauer Museum of Art, and the Museum of Modern Art. He was the recipient of the 2007 AIGA Medal.[13] He was also the recipient of a Chrysler Award in 1997. </p>
+
+<p>To this day, Fella continues to upload pictures of his art to his instagram as well as his blog, in the hopes to continue to teach and inspire up-and-coming designers</p></article>
+  <aside>
+	<img class="fella" src="links/fella.jpg" width="100%">
+	<p><em>Image taken of Ed Fella Circa 2002.</em></p>
+  <img class="fella" src="links/artwork.jpg" width="100%"
+    <p><p> <em>Ed Fella, "THIS IS What WILL NEVER DO Because DO IS WHAT this NEVER WILL.," Book 21, 1989–98, © Ed Fella</em></p></aside>
+  <footer> <em>© Charlie Evangelho 2026</em>
+  </footer>
+</div>
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+<body>
+</body>
+</html>
